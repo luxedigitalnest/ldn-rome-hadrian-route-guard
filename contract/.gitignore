@@ -4,3 +4,6 @@ build/
 solc-windows-*.exe
 package.json
 package-lock.json
+
+local-foundry/
+foundry-v*.zip
