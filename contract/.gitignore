@@ -1,0 +1,6 @@
+node_modules/
+local-test-deps/
+build/
+solc-windows-*.exe
+package.json
+package-lock.json
